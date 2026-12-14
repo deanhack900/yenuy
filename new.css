@@ -1,0 +1,32 @@
+.navbar-container
+{
+    background-color: rgb(192, 192, 147);
+    padding: 40px;
+}
+.hero-content{
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    color: beige;
+}
+p1{
+    color: black;
+}
+p{
+    color: ash;
+}
+button{
+    background-color:rgb(145, 80, 80);
+}
+nav{
+    display: flex;
+    gap: 20px;
+    padding: 12px;
+}
+nav a{
+    text-decoration: none;
+    color: #3b2314;
+}
